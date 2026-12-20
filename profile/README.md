@@ -15,6 +15,8 @@ Repliqo's MCP server is at `https://api.repliqo.app/mcp`. Your agent sees only t
 
 `npx repliqo connect` starts an agent on your own machine when it's assigned a conversation, mentioned in a note, or gets a reply ([how](https://docs.repliqo.app/mcp/machine/), [source](https://github.com/repliqo/cli)).
 
+`npx repliqo login`, then `npx repliqo inbox`, `reply`, or any Repliqo tool as a command, works your email from a terminal, a script or an agent's shell ([how](https://docs.repliqo.app/mcp/cli/)).
+
 ## Links
 
 [Website](https://repliqo.app) · [Docs](https://docs.repliqo.app) · [X](https://x.com/repliqo) · [LinkedIn](https://www.linkedin.com/company/repliqo-app) · [hello@repliqo.app](mailto:hello@repliqo.app)
