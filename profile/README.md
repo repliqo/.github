@@ -13,7 +13,7 @@ Repliqo's MCP server is at `https://api.repliqo.app/mcp`. Your agent sees only t
 | OpenClaw | `openclaw skills install @repliqo/repliqo` ([ClawHub](https://clawhub.ai/repliqo/skills/repliqo), [setup](https://docs.repliqo.app/mcp/openclaw/)) |
 | Any MCP client | [Connect](https://docs.repliqo.app/mcp/connect/) |
 
-`npx repliqo connect` starts an agent on your own machine when it's assigned a conversation, mentioned in a note, or gets a reply ([how](https://docs.repliqo.app/mcp/machine/)).
+`npx repliqo connect` starts an agent on your own machine when it's assigned a conversation, mentioned in a note, or gets a reply ([how](https://docs.repliqo.app/mcp/machine/), [source](https://github.com/repliqo/cli)).
 
 ## Links
 
